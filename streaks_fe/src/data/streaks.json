@@ -1,5 +1,5 @@
 {
-    "date_updated": "2026-11-15T23:41:18.362202-06:00",
+    "date_updated": "2026-11-22T23:41:18.981302-06:00",
     "all_time": {
         "Unbeaten": [
             {
@@ -27136,8 +27136,8 @@
             {
                 "country": "Guyana",
                 "current": true,
-                "total": 10,
-                "wins": 10,
+                "total": 11,
+                "wins": 11,
                 "draws": 0,
                 "losses": 0,
                 "date_started": "2025-06-10",
@@ -27231,108 +27231,15 @@
                         "away_score": 0,
                         "tournament": "CONCACAF Nations League B",
                         "host": "Guyana"
-                    }
-                ],
-                "details_end": {}
-            },
-            {
-                "country": "Netherlands",
-                "current": true,
-                "total": 10,
-                "wins": 6,
-                "draws": 4,
-                "losses": 0,
-                "date_started": "2026-06-08",
-                "details_streak": [
-                    {
-                        "date": "2026-06-08",
-                        "home_team": "Netherlands",
-                        "away_team": "Uzbekistan",
-                        "home_score": 2,
-                        "away_score": 1,
-                        "tournament": "Friendly",
-                        "host": "United States"
                     },
                     {
-                        "date": "2026-06-14",
-                        "home_team": "Japan",
-                        "away_team": "Netherlands",
-                        "home_score": 2,
+                        "date": "2026-11-16",
+                        "home_team": "Guyana",
+                        "away_team": "Puerto Rico",
+                        "home_score": 4,
                         "away_score": 2,
-                        "tournament": "World Cup",
-                        "host": "United States"
-                    },
-                    {
-                        "date": "2026-06-20",
-                        "home_team": "Netherlands",
-                        "away_team": "Sweden",
-                        "home_score": 5,
-                        "away_score": 1,
-                        "tournament": "World Cup",
-                        "host": "United States"
-                    },
-                    {
-                        "date": "2026-06-25",
-                        "home_team": "Netherlands",
-                        "away_team": "Tunisia",
-                        "home_score": 3,
-                        "away_score": 1,
-                        "tournament": "World Cup",
-                        "host": "United States"
-                    },
-                    {
-                        "date": "2026-06-29",
-                        "home_team": "Morocco",
-                        "away_team": "Netherlands",
-                        "home_score": 1,
-                        "away_score": 1,
-                        "tournament": "World Cup",
-                        "host": "Mexico"
-                    },
-                    {
-                        "date": "2026-09-24",
-                        "home_team": "Netherlands",
-                        "away_team": "Germany",
-                        "home_score": 1,
-                        "away_score": 1,
-                        "tournament": "European Nations League A",
-                        "host": "Netherlands"
-                    },
-                    {
-                        "date": "2026-09-27",
-                        "home_team": "Serbia",
-                        "away_team": "Netherlands",
-                        "home_score": 1,
-                        "away_score": 2,
-                        "tournament": "European Nations League A",
-                        "host": "Serbia"
-                    },
-                    {
-                        "date": "2026-10-01",
-                        "home_team": "Greece",
-                        "away_team": "Netherlands",
-                        "home_score": 2,
-                        "away_score": 2,
-                        "tournament": "European Nations League A",
-                        "host": "Greece"
-                    },
-                    {
-                        "date": "2026-10-04",
-                        "home_team": "Netherlands",
-                        "away_team": "Serbia",
-                        "home_score": 2,
-                        "away_score": 1,
-                        "tournament": "European Nations League A",
-                        "host": "Netherlands"
-                    },
-                    {
-                        "date": "2026-11-13",
-                        "home_team": "Netherlands",
-                        "away_team": "Greece",
-                        "home_score": 7,
-                        "away_score": 0,
-                        "tournament": "European Nations League A",
-                        "host": "Netherlands"
+                        "tournament": "CONCACAF Nations League B",
+                        "host": "Guyana"
                     }
                 ],
                 "details_end": {}
@@ -27340,8 +27247,8 @@
             {
                 "country": "Cuba",
                 "current": true,
-                "total": 9,
-                "wins": 5,
+                "total": 10,
+                "wins": 6,
                 "draws": 4,
                 "losses": 0,
                 "date_started": "2025-11-12",
@@ -27426,6 +27333,108 @@
                         "away_score": 1,
                         "tournament": "CONCACAF Nations League B",
                         "host": "Cuba"
+                    },
+                    {
+                        "date": "2026-11-16",
+                        "home_team": "Cuba",
+                        "away_team": "Grenada",
+                        "home_score": 9,
+                        "away_score": 0,
+                        "tournament": "CONCACAF Nations League B",
+                        "host": "Cuba"
+                    }
+                ],
+                "details_end": {}
+            },
+            {
+                "country": "Slovakia",
+                "current": true,
+                "total": 9,
+                "wins": 5,
+                "draws": 4,
+                "losses": 0,
+                "date_started": "2026-03-31",
+                "details_streak": [
+                    {
+                        "date": "2026-03-31",
+                        "home_team": "Slovakia",
+                        "away_team": "Romania",
+                        "home_score": 2,
+                        "away_score": 0,
+                        "tournament": "Friendly",
+                        "host": "Slovakia"
+                    },
+                    {
+                        "date": "2026-06-01",
+                        "home_team": "Slovakia",
+                        "away_team": "Malta",
+                        "home_score": 2,
+                        "away_score": 1,
+                        "tournament": "Friendly",
+                        "host": "Slovakia"
+                    },
+                    {
+                        "date": "2026-06-05",
+                        "home_team": "Slovakia",
+                        "away_team": "Montenegro",
+                        "home_score": 2,
+                        "away_score": 2,
+                        "tournament": "Friendly",
+                        "host": "Slovakia"
+                    },
+                    {
+                        "date": "2026-09-26",
+                        "home_team": "Slovakia",
+                        "away_team": "Moldova",
+                        "home_score": 2,
+                        "away_score": 0,
+                        "tournament": "European Nations League C",
+                        "host": "Slovakia"
+                    },
+                    {
+                        "date": "2026-09-29",
+                        "home_team": "Slovakia",
+                        "away_team": "Kazakhstan",
+                        "home_score": 2,
+                        "away_score": 1,
+                        "tournament": "European Nations League C",
+                        "host": "Slovakia"
+                    },
+                    {
+                        "date": "2026-10-02",
+                        "home_team": "Faroe Islands",
+                        "away_team": "Slovakia",
+                        "home_score": 1,
+                        "away_score": 1,
+                        "tournament": "European Nations League C",
+                        "host": "Faroe Islands"
+                    },
+                    {
+                        "date": "2026-10-06",
+                        "home_team": "Moldova",
+                        "away_team": "Slovakia",
+                        "home_score": 0,
+                        "away_score": 4,
+                        "tournament": "European Nations League C",
+                        "host": "Moldova"
+                    },
+                    {
+                        "date": "2026-11-13",
+                        "home_team": "Slovakia",
+                        "away_team": "Faroe Islands",
+                        "home_score": 2,
+                        "away_score": 2,
+                        "tournament": "European Nations League C",
+                        "host": "Slovakia"
+                    },
+                    {
+                        "date": "2026-11-16",
+                        "home_team": "Kazakhstan",
+                        "away_team": "Slovakia",
+                        "home_score": 2,
+                        "away_score": 2,
+                        "tournament": "European Nations League C",
+                        "host": "Kazakhstan"
                     }
                 ],
                 "details_end": {}
@@ -27515,85 +27524,169 @@
                 "details_end": {}
             },
             {
-                "country": "Slovakia",
+                "country": "Estonia",
                 "current": true,
                 "total": 8,
                 "wins": 5,
                 "draws": 3,
                 "losses": 0,
-                "date_started": "2026-03-31",
+                "date_started": "2026-06-06",
                 "details_streak": [
                     {
-                        "date": "2026-03-31",
-                        "home_team": "Slovakia",
-                        "away_team": "Romania",
-                        "home_score": 2,
+                        "date": "2026-06-06",
+                        "home_team": "Estonia",
+                        "away_team": "Faroe Islands",
+                        "home_score": 1,
                         "away_score": 0,
-                        "tournament": "Friendly",
-                        "host": "Slovakia"
+                        "tournament": "Baltic Cup",
+                        "host": "Estonia"
                     },
                     {
-                        "date": "2026-06-01",
-                        "home_team": "Slovakia",
-                        "away_team": "Malta",
-                        "home_score": 2,
-                        "away_score": 1,
-                        "tournament": "Friendly",
-                        "host": "Slovakia"
-                    },
-                    {
-                        "date": "2026-06-05",
-                        "home_team": "Slovakia",
-                        "away_team": "Montenegro",
-                        "home_score": 2,
-                        "away_score": 2,
-                        "tournament": "Friendly",
-                        "host": "Slovakia"
+                        "date": "2026-06-09",
+                        "home_team": "Estonia",
+                        "away_team": "Lithuania",
+                        "home_score": 1,
+                        "away_score": 0,
+                        "tournament": "Baltic Cup",
+                        "host": "Estonia"
                     },
                     {
                         "date": "2026-09-26",
-                        "home_team": "Slovakia",
-                        "away_team": "Moldova",
-                        "home_score": 2,
-                        "away_score": 0,
-                        "tournament": "European Nations League C",
-                        "host": "Slovakia"
-                    },
-                    {
-                        "date": "2026-09-29",
-                        "home_team": "Slovakia",
-                        "away_team": "Kazakhstan",
-                        "home_score": 2,
-                        "away_score": 1,
-                        "tournament": "European Nations League C",
-                        "host": "Slovakia"
-                    },
-                    {
-                        "date": "2026-10-02",
-                        "home_team": "Faroe Islands",
-                        "away_team": "Slovakia",
+                        "home_team": "Iceland",
+                        "away_team": "Estonia",
                         "home_score": 1,
                         "away_score": 1,
                         "tournament": "European Nations League C",
-                        "host": "Faroe Islands"
+                        "host": "Iceland"
+                    },
+                    {
+                        "date": "2026-09-29",
+                        "home_team": "Bulgaria",
+                        "away_team": "Estonia",
+                        "home_score": 0,
+                        "away_score": 0,
+                        "tournament": "European Nations League C",
+                        "host": "Bulgaria"
+                    },
+                    {
+                        "date": "2026-10-03",
+                        "home_team": "Estonia",
+                        "away_team": "Luxembourg",
+                        "home_score": 1,
+                        "away_score": 0,
+                        "tournament": "European Nations League C",
+                        "host": "Estonia"
                     },
                     {
                         "date": "2026-10-06",
-                        "home_team": "Moldova",
-                        "away_team": "Slovakia",
+                        "home_team": "Estonia",
+                        "away_team": "Iceland",
                         "home_score": 0,
-                        "away_score": 4,
+                        "away_score": 0,
                         "tournament": "European Nations League C",
-                        "host": "Moldova"
+                        "host": "Estonia"
                     },
                     {
                         "date": "2026-11-13",
-                        "home_team": "Slovakia",
-                        "away_team": "Faroe Islands",
-                        "home_score": 2,
-                        "away_score": 2,
+                        "home_team": "Luxembourg",
+                        "away_team": "Estonia",
+                        "home_score": 0,
+                        "away_score": 1,
                         "tournament": "European Nations League C",
-                        "host": "Slovakia"
+                        "host": "Luxembourg"
+                    },
+                    {
+                        "date": "2026-11-16",
+                        "home_team": "Estonia",
+                        "away_team": "Bulgaria",
+                        "home_score": 2,
+                        "away_score": 1,
+                        "tournament": "European Nations League C",
+                        "host": "Estonia"
+                    }
+                ],
+                "details_end": {}
+            },
+            {
+                "country": "Angola",
+                "current": true,
+                "total": 8,
+                "wins": 4,
+                "draws": 4,
+                "losses": 0,
+                "date_started": "2025-12-26",
+                "details_streak": [
+                    {
+                        "date": "2025-12-26",
+                        "home_team": "Angola",
+                        "away_team": "Zimbabwe",
+                        "home_score": 1,
+                        "away_score": 1,
+                        "tournament": "African Nations Cup",
+                        "host": "Morocco"
+                    },
+                    {
+                        "date": "2025-12-29",
+                        "home_team": "Angola",
+                        "away_team": "Egypt",
+                        "home_score": 0,
+                        "away_score": 0,
+                        "tournament": "African Nations Cup",
+                        "host": "Morocco"
+                    },
+                    {
+                        "date": "2026-06-05",
+                        "home_team": "Angola",
+                        "away_team": "Mauritania",
+                        "home_score": 1,
+                        "away_score": 1,
+                        "tournament": "Friendly",
+                        "host": "Morocco"
+                    },
+                    {
+                        "date": "2026-06-09",
+                        "home_team": "Angola",
+                        "away_team": "Central African Republic",
+                        "home_score": 3,
+                        "away_score": 0,
+                        "tournament": "Friendly",
+                        "host": "Morocco"
+                    },
+                    {
+                        "date": "2026-09-25",
+                        "home_team": "Egypt",
+                        "away_team": "Angola",
+                        "home_score": 0,
+                        "away_score": 0,
+                        "tournament": "African Nations Cup qualifier",
+                        "host": "Egypt"
+                    },
+                    {
+                        "date": "2026-10-06",
+                        "home_team": "Angola",
+                        "away_team": "Malawi",
+                        "home_score": 3,
+                        "away_score": 1,
+                        "tournament": "African Nations Cup qualifier",
+                        "host": "Angola"
+                    },
+                    {
+                        "date": "2026-11-14",
+                        "home_team": "Angola",
+                        "away_team": "South Sudan",
+                        "home_score": 2,
+                        "away_score": 0,
+                        "tournament": "African Nations Cup qualifier",
+                        "host": "Angola"
+                    },
+                    {
+                        "date": "2026-11-17",
+                        "home_team": "South Sudan",
+                        "away_team": "Angola",
+                        "home_score": 0,
+                        "away_score": 1,
+                        "tournament": "African Nations Cup qualifier",
+                        "host": "South Sudan"
                     }
                 ],
                 "details_end": {}
@@ -27603,8 +27696,8 @@
             {
                 "country": "Guyana",
                 "current": true,
-                "total": 10,
-                "wins": 10,
+                "total": 11,
+                "wins": 11,
                 "draws": 0,
                 "losses": 0,
                 "date_started": "2025-06-10",
@@ -27698,72 +27791,81 @@
                         "away_score": 0,
                         "tournament": "CONCACAF Nations League B",
                         "host": "Guyana"
+                    },
+                    {
+                        "date": "2026-11-16",
+                        "home_team": "Guyana",
+                        "away_team": "Puerto Rico",
+                        "home_score": 4,
+                        "away_score": 2,
+                        "tournament": "CONCACAF Nations League B",
+                        "host": "Guyana"
                     }
                 ],
                 "details_end": {}
             },
             {
-                "country": "St Vincent & Grenadines",
+                "country": "United States",
                 "current": true,
                 "total": 6,
                 "wins": 6,
                 "draws": 0,
                 "losses": 0,
-                "date_started": "2026-03-29",
+                "date_started": "2026-09-26",
                 "details_streak": [
                     {
-                        "date": "2026-03-29",
-                        "home_team": "St Vincent & Grenadines",
-                        "away_team": "Barbados",
-                        "home_score": 3,
-                        "away_score": 2,
-                        "tournament": "CONCACAF Series",
-                        "host": "Bonaire"
-                    },
-                    {
                         "date": "2026-09-26",
-                        "home_team": "St Vincent & Grenadines",
-                        "away_team": "French Guiana",
-                        "home_score": 2,
+                        "home_team": "United States",
+                        "away_team": "Peru",
+                        "home_score": 4,
                         "away_score": 1,
-                        "tournament": "CONCACAF Nations League B",
-                        "host": "Belize"
+                        "tournament": "Friendly",
+                        "host": "United States"
                     },
                     {
                         "date": "2026-09-29",
-                        "home_team": "Belize",
-                        "away_team": "St Vincent & Grenadines",
-                        "home_score": 0,
-                        "away_score": 1,
-                        "tournament": "CONCACAF Nations League B",
-                        "host": "Belize"
+                        "home_team": "United States",
+                        "away_team": "Chile",
+                        "home_score": 4,
+                        "away_score": 2,
+                        "tournament": "Friendly",
+                        "host": "United States"
                     },
                     {
                         "date": "2026-10-03",
-                        "home_team": "St Vincent & Grenadines",
-                        "away_team": "Sint Maarten",
-                        "home_score": 4,
-                        "away_score": 2,
-                        "tournament": "CONCACAF Nations League B",
-                        "host": "Belize"
+                        "home_team": "United States",
+                        "away_team": "Mexico",
+                        "home_score": 3,
+                        "away_score": 0,
+                        "tournament": "Friendly",
+                        "host": "United States"
                     },
                     {
                         "date": "2026-10-06",
-                        "home_team": "St Vincent & Grenadines",
-                        "away_team": "Sint Maarten",
-                        "home_score": 4,
+                        "home_team": "United States",
+                        "away_team": "Canada",
+                        "home_score": 1,
                         "away_score": 0,
-                        "tournament": "CONCACAF Nations League B",
-                        "host": "Belize"
+                        "tournament": "Friendly",
+                        "host": "United States"
                     },
                     {
                         "date": "2026-11-14",
-                        "home_team": "St Vincent & Grenadines",
-                        "away_team": "Belize",
-                        "home_score": 1,
+                        "home_team": "United States",
+                        "away_team": "Haiti",
+                        "home_score": 6,
                         "away_score": 0,
-                        "tournament": "CONCACAF Nations League B",
-                        "host": "St Vincent & Grenadines"
+                        "tournament": "CONCACAF Nations League",
+                        "host": "United States"
+                    },
+                    {
+                        "date": "2026-11-17",
+                        "home_team": "United States",
+                        "away_team": "Haiti",
+                        "home_score": 2,
+                        "away_score": 0,
+                        "tournament": "CONCACAF Nations League",
+                        "host": "United States"
                     }
                 ],
                 "details_end": {}
@@ -27826,67 +27928,10 @@
                 "details_end": {}
             },
             {
-                "country": "United States",
+                "country": "Saint Lucia",
                 "current": true,
                 "total": 5,
                 "wins": 5,
-                "draws": 0,
-                "losses": 0,
-                "date_started": "2026-09-26",
-                "details_streak": [
-                    {
-                        "date": "2026-09-26",
-                        "home_team": "United States",
-                        "away_team": "Peru",
-                        "home_score": 4,
-                        "away_score": 1,
-                        "tournament": "Friendly",
-                        "host": "United States"
-                    },
-                    {
-                        "date": "2026-09-29",
-                        "home_team": "United States",
-                        "away_team": "Chile",
-                        "home_score": 4,
-                        "away_score": 2,
-                        "tournament": "Friendly",
-                        "host": "United States"
-                    },
-                    {
-                        "date": "2026-10-03",
-                        "home_team": "United States",
-                        "away_team": "Mexico",
-                        "home_score": 3,
-                        "away_score": 0,
-                        "tournament": "Friendly",
-                        "host": "United States"
-                    },
-                    {
-                        "date": "2026-10-06",
-                        "home_team": "United States",
-                        "away_team": "Canada",
-                        "home_score": 1,
-                        "away_score": 0,
-                        "tournament": "Friendly",
-                        "host": "United States"
-                    },
-                    {
-                        "date": "2026-11-14",
-                        "home_team": "United States",
-                        "away_team": "Haiti",
-                        "home_score": 6,
-                        "away_score": 0,
-                        "tournament": "CONCACAF Nations League",
-                        "host": "United States"
-                    }
-                ],
-                "details_end": {}
-            },
-            {
-                "country": "Saint Lucia",
-                "current": true,
-                "total": 4,
-                "wins": 4,
                 "draws": 0,
                 "losses": 0,
                 "date_started": "2026-09-28",
@@ -27926,6 +27971,15 @@
                         "away_score": 1,
                         "tournament": "CONCACAF Nations League B",
                         "host": "Guadeloupe"
+                    },
+                    {
+                        "date": "2026-11-17",
+                        "home_team": "Saint Lucia",
+                        "away_team": "Barbados",
+                        "home_score": 2,
+                        "away_score": 0,
+                        "tournament": "CONCACAF Nations League B",
+                        "host": "Guadeloupe"
                     }
                 ],
                 "details_end": {}
@@ -27933,8 +27987,8 @@
             {
                 "country": "French Guiana",
                 "current": true,
-                "total": 4,
-                "wins": 4,
+                "total": 5,
+                "wins": 5,
                 "draws": 0,
                 "losses": 0,
                 "date_started": "2026-09-29",
@@ -27974,54 +28028,15 @@
                         "away_score": 1,
                         "tournament": "CONCACAF Nations League B",
                         "host": "St Vincent & Grenadines"
-                    }
-                ],
-                "details_end": {}
-            },
-            {
-                "country": "Puerto Rico",
-                "current": true,
-                "total": 4,
-                "wins": 4,
-                "draws": 0,
-                "losses": 0,
-                "date_started": "2026-09-27",
-                "details_streak": [
+                    },
                     {
-                        "date": "2026-09-27",
-                        "home_team": "Dominica",
-                        "away_team": "Puerto Rico",
+                        "date": "2026-11-17",
+                        "home_team": "St Vincent & Grenadines",
+                        "away_team": "French Guiana",
                         "home_score": 0,
-                        "away_score": 2,
+                        "away_score": 1,
                         "tournament": "CONCACAF Nations League B",
-                        "host": "Dominica"
-                    },
-                    {
-                        "date": "2026-10-01",
-                        "home_team": "Puerto Rico",
-                        "away_team": "Cayman Islands",
-                        "home_score": 3,
-                        "away_score": 0,
-                        "tournament": "CONCACAF Nations League B",
-                        "host": "Dominica"
-                    },
-                    {
-                        "date": "2026-10-04",
-                        "home_team": "Puerto Rico",
-                        "away_team": "Cayman Islands",
-                        "home_score": 1,
-                        "away_score": 0,
-                        "tournament": "CONCACAF Nations League B",
-                        "host": "Puerto Rico"
-                    },
-                    {
-                        "date": "2026-11-13",
-                        "home_team": "Puerto Rico",
-                        "away_team": "Dominica",
-                        "home_score": 4,
-                        "away_score": 2,
-                        "tournament": "CONCACAF Nations League B",
-                        "host": "Guyana"
+                        "host": "St Vincent & Grenadines"
                     }
                 ],
                 "details_end": {}
@@ -28142,10 +28157,10 @@
             {
                 "country": "Brunei",
                 "current": true,
-                "total": 9,
+                "total": 10,
                 "wins": 0,
                 "draws": 0,
-                "losses": 9,
+                "losses": 10,
                 "date_started": "2025-10-09",
                 "details_streak": [
                     {
@@ -28225,6 +28240,15 @@
                         "home_team": "Thailand",
                         "away_team": "Brunei",
                         "home_score": 6,
+                        "away_score": 0,
+                        "tournament": "King's Cup",
+                        "host": "Thailand"
+                    },
+                    {
+                        "date": "2026-11-17",
+                        "home_team": "Oman",
+                        "away_team": "Brunei",
+                        "home_score": 7,
                         "away_score": 0,
                         "tournament": "King's Cup",
                         "host": "Thailand"
@@ -28312,6 +28336,90 @@
                         "away_score": 0,
                         "tournament": "Vietnam FF Cup",
                         "host": "Vietnam"
+                    }
+                ],
+                "details_end": {}
+            },
+            {
+                "country": "Bermuda",
+                "current": true,
+                "total": 8,
+                "wins": 0,
+                "draws": 0,
+                "losses": 8,
+                "date_started": "2026-03-25",
+                "details_streak": [
+                    {
+                        "date": "2026-03-25",
+                        "home_team": "DR Congo",
+                        "away_team": "Bermuda",
+                        "home_score": 2,
+                        "away_score": 0,
+                        "tournament": "Friendly",
+                        "host": "Mexico"
+                    },
+                    {
+                        "date": "2026-06-06",
+                        "home_team": "Cape Verde",
+                        "away_team": "Bermuda",
+                        "home_score": 3,
+                        "away_score": 0,
+                        "tournament": "Friendly",
+                        "host": "United States"
+                    },
+                    {
+                        "date": "2026-09-25",
+                        "home_team": "Guadeloupe",
+                        "away_team": "Bermuda",
+                        "home_score": 2,
+                        "away_score": 1,
+                        "tournament": "CONCACAF Nations League B",
+                        "host": "Saint Lucia"
+                    },
+                    {
+                        "date": "2026-09-28",
+                        "home_team": "Saint Lucia",
+                        "away_team": "Bermuda",
+                        "home_score": 5,
+                        "away_score": 2,
+                        "tournament": "CONCACAF Nations League B",
+                        "host": "Saint Lucia"
+                    },
+                    {
+                        "date": "2026-10-02",
+                        "home_team": "Barbados",
+                        "away_team": "Bermuda",
+                        "home_score": 4,
+                        "away_score": 1,
+                        "tournament": "CONCACAF Nations League B",
+                        "host": "Barbados"
+                    },
+                    {
+                        "date": "2026-10-05",
+                        "home_team": "Barbados",
+                        "away_team": "Bermuda",
+                        "home_score": 2,
+                        "away_score": 1,
+                        "tournament": "CONCACAF Nations League B",
+                        "host": "Barbados"
+                    },
+                    {
+                        "date": "2026-11-13",
+                        "home_team": "Saint Lucia",
+                        "away_team": "Bermuda",
+                        "home_score": 2,
+                        "away_score": 1,
+                        "tournament": "CONCACAF Nations League B",
+                        "host": "Guadeloupe"
+                    },
+                    {
+                        "date": "2026-11-16",
+                        "home_team": "Guadeloupe",
+                        "away_team": "Bermuda",
+                        "home_score": 4,
+                        "away_score": 1,
+                        "tournament": "CONCACAF Nations League B",
+                        "host": "Guadeloupe"
                     }
                 ],
                 "details_end": {}
@@ -28480,6 +28588,90 @@
                         "away_score": 2,
                         "tournament": "European Nations League C",
                         "host": "Finland"
+                    }
+                ],
+                "details_end": {}
+            },
+            {
+                "country": "Serbia",
+                "current": true,
+                "total": 8,
+                "wins": 0,
+                "draws": 0,
+                "losses": 8,
+                "date_started": "2026-05-31",
+                "details_streak": [
+                    {
+                        "date": "2026-05-31",
+                        "home_team": "Cape Verde",
+                        "away_team": "Serbia",
+                        "home_score": 3,
+                        "away_score": 0,
+                        "tournament": "Friendly",
+                        "host": "Portugal"
+                    },
+                    {
+                        "date": "2026-06-04",
+                        "home_team": "Mexico",
+                        "away_team": "Serbia",
+                        "home_score": 5,
+                        "away_score": 1,
+                        "tournament": "Friendly",
+                        "host": "Mexico"
+                    },
+                    {
+                        "date": "2026-09-24",
+                        "home_team": "Serbia",
+                        "away_team": "Greece",
+                        "home_score": 1,
+                        "away_score": 2,
+                        "tournament": "European Nations League A",
+                        "host": "Serbia"
+                    },
+                    {
+                        "date": "2026-09-27",
+                        "home_team": "Serbia",
+                        "away_team": "Netherlands",
+                        "home_score": 1,
+                        "away_score": 2,
+                        "tournament": "European Nations League A",
+                        "host": "Serbia"
+                    },
+                    {
+                        "date": "2026-10-01",
+                        "home_team": "Germany",
+                        "away_team": "Serbia",
+                        "home_score": 2,
+                        "away_score": 0,
+                        "tournament": "European Nations League A",
+                        "host": "Germany"
+                    },
+                    {
+                        "date": "2026-10-04",
+                        "home_team": "Netherlands",
+                        "away_team": "Serbia",
+                        "home_score": 2,
+                        "away_score": 1,
+                        "tournament": "European Nations League A",
+                        "host": "Netherlands"
+                    },
+                    {
+                        "date": "2026-11-13",
+                        "home_team": "Serbia",
+                        "away_team": "Germany",
+                        "home_score": 1,
+                        "away_score": 3,
+                        "tournament": "European Nations League A",
+                        "host": "Serbia"
+                    },
+                    {
+                        "date": "2026-11-16",
+                        "home_team": "Greece",
+                        "away_team": "Serbia",
+                        "home_score": 1,
+                        "away_score": 0,
+                        "tournament": "European Nations League A",
+                        "host": "Greece"
                     }
                 ],
                 "details_end": {}
@@ -29309,141 +29501,12 @@
                 "details_end": {}
             },
             {
-                "country": "Macao",
-                "current": true,
-                "total": 13,
-                "wins": 0,
-                "draws": 1,
-                "losses": 12,
-                "date_started": "2023-03-26",
-                "details_streak": [
-                    {
-                        "date": "2023-03-26",
-                        "home_team": "Macao",
-                        "away_team": "Singapore",
-                        "home_score": 0,
-                        "away_score": 1,
-                        "tournament": "Friendly",
-                        "host": "Macao"
-                    },
-                    {
-                        "date": "2023-06-19",
-                        "home_team": "Myanmar",
-                        "away_team": "Macao",
-                        "home_score": 2,
-                        "away_score": 0,
-                        "tournament": "Friendly",
-                        "host": "China"
-                    },
-                    {
-                        "date": "2023-09-06",
-                        "home_team": "Macao",
-                        "away_team": "Bhutan",
-                        "home_score": 0,
-                        "away_score": 1,
-                        "tournament": "Friendly",
-                        "host": "Macao"
-                    },
-                    {
-                        "date": "2023-09-11",
-                        "home_team": "Cambodia",
-                        "away_team": "Macao",
-                        "home_score": 4,
-                        "away_score": 0,
-                        "tournament": "Friendly",
-                        "host": "Cambodia"
-                    },
-                    {
-                        "date": "2023-10-12",
-                        "home_team": "Myanmar",
-                        "away_team": "Macao",
-                        "home_score": 5,
-                        "away_score": 1,
-                        "tournament": "World Cup and Asian Cup qual",
-                        "host": "Myanmar"
-                    },
-                    {
-                        "date": "2023-10-17",
-                        "home_team": "Macao",
-                        "away_team": "Myanmar",
-                        "home_score": 0,
-                        "away_score": 0,
-                        "tournament": "World Cup and Asian Cup qual",
-                        "host": "Macao"
-                    },
-                    {
-                        "date": "2024-09-06",
-                        "home_team": "Brunei",
-                        "away_team": "Macao",
-                        "home_score": 3,
-                        "away_score": 0,
-                        "tournament": "Asian Cup qualifier",
-                        "host": "Brunei"
-                    },
-                    {
-                        "date": "2024-09-10",
-                        "home_team": "Macao",
-                        "away_team": "Brunei",
-                        "home_score": 0,
-                        "away_score": 1,
-                        "tournament": "Asian Cup qualifier",
-                        "host": "Macao"
-                    },
-                    {
-                        "date": "2024-12-14",
-                        "home_team": "Guam",
-                        "away_team": "Macao",
-                        "home_score": 2,
-                        "away_score": 1,
-                        "tournament": "East Asian Championship qual",
-                        "host": "Hong Kong"
-                    },
-                    {
-                        "date": "2025-03-19",
-                        "home_team": "Hong Kong",
-                        "away_team": "Macao",
-                        "home_score": 2,
-                        "away_score": 0,
-                        "tournament": "Friendly",
-                        "host": "Hong Kong"
-                    },
-                    {
-                        "date": "2025-06-05",
-                        "home_team": "Taiwan",
-                        "away_team": "Macao",
-                        "home_score": 2,
-                        "away_score": 0,
-                        "tournament": "Friendly",
-                        "host": "Taiwan"
-                    },
-                    {
-                        "date": "2026-03-26",
-                        "home_team": "Aruba",
-                        "away_team": "Macao",
-                        "home_score": 4,
-                        "away_score": 1,
-                        "tournament": "FIFA Series",
-                        "host": "Rwanda"
-                    },
-                    {
-                        "date": "2026-03-29",
-                        "home_team": "Tanzania",
-                        "away_team": "Macao",
-                        "home_score": 6,
-                        "away_score": 0,
-                        "tournament": "FIFA Series",
-                        "host": "Rwanda"
-                    }
-                ],
-                "details_end": {}
-            },
-            {
                 "country": "Bermuda",
                 "current": true,
-                "total": 13,
+                "total": 14,
                 "wins": 0,
                 "draws": 1,
-                "losses": 12,
+                "losses": 13,
                 "date_started": "2025-09-05",
                 "details_streak": [
                     {
@@ -29562,6 +29625,15 @@
                         "away_score": 1,
                         "tournament": "CONCACAF Nations League B",
                         "host": "Guadeloupe"
+                    },
+                    {
+                        "date": "2026-11-16",
+                        "home_team": "Guadeloupe",
+                        "away_team": "Bermuda",
+                        "home_score": 4,
+                        "away_score": 1,
+                        "tournament": "CONCACAF Nations League B",
+                        "host": "Guadeloupe"
                     }
                 ],
                 "details_end": {}
@@ -29569,10 +29641,10 @@
             {
                 "country": "North Macedonia",
                 "current": true,
-                "total": 13,
+                "total": 14,
                 "wins": 0,
                 "draws": 5,
-                "losses": 8,
+                "losses": 9,
                 "date_started": "2025-10-10",
                 "details_streak": [
                     {
@@ -29691,6 +29763,15 @@
                         "away_score": 1,
                         "tournament": "European Nations League B",
                         "host": "Scotland"
+                    },
+                    {
+                        "date": "2026-11-16",
+                        "home_team": "North Macedonia",
+                        "away_team": "Slovenia",
+                        "home_score": 0,
+                        "away_score": 3,
+                        "tournament": "European Nations League B",
+                        "host": "North Macedonia"
                     }
                 ],
                 "details_end": {}
@@ -29698,106 +29779,136 @@
         ],
         "Drawing": [
             {
-                "country": "Faroe Islands",
-                "current": true,
-                "total": 5,
-                "wins": 0,
-                "draws": 5,
-                "losses": 0,
-                "date_started": "2026-09-26",
-                "details_streak": [
-                    {
-                        "date": "2026-09-26",
-                        "home_team": "Faroe Islands",
-                        "away_team": "Kazakhstan",
-                        "home_score": 1,
-                        "away_score": 1,
-                        "tournament": "European Nations League C",
-                        "host": "Faroe Islands"
-                    },
-                    {
-                        "date": "2026-09-29",
-                        "home_team": "Moldova",
-                        "away_team": "Faroe Islands",
-                        "home_score": 1,
-                        "away_score": 1,
-                        "tournament": "European Nations League C",
-                        "host": "Moldova"
-                    },
-                    {
-                        "date": "2026-10-02",
-                        "home_team": "Faroe Islands",
-                        "away_team": "Slovakia",
-                        "home_score": 1,
-                        "away_score": 1,
-                        "tournament": "European Nations League C",
-                        "host": "Faroe Islands"
-                    },
-                    {
-                        "date": "2026-10-06",
-                        "home_team": "Kazakhstan",
-                        "away_team": "Faroe Islands",
-                        "home_score": 2,
-                        "away_score": 2,
-                        "tournament": "European Nations League C",
-                        "host": "Kazakhstan"
-                    },
-                    {
-                        "date": "2026-11-13",
-                        "home_team": "Slovakia",
-                        "away_team": "Faroe Islands",
-                        "home_score": 2,
-                        "away_score": 2,
-                        "tournament": "European Nations League C",
-                        "host": "Slovakia"
-                    }
-                ],
-                "details_end": {}
-            },
-            {
-                "country": "Panama",
+                "country": "Israel",
                 "current": true,
                 "total": 4,
                 "wins": 0,
                 "draws": 4,
                 "losses": 0,
-                "date_started": "2026-09-25",
+                "date_started": "2026-10-01",
                 "details_streak": [
                     {
-                        "date": "2026-09-25",
-                        "home_team": "India",
-                        "away_team": "Panama",
+                        "date": "2026-10-01",
+                        "home_team": "Israel",
+                        "away_team": "Kosovo",
+                        "home_score": 0,
+                        "away_score": 0,
+                        "tournament": "European Nations League B",
+                        "host": "Hungary"
+                    },
+                    {
+                        "date": "2026-10-04",
+                        "home_team": "Ireland",
+                        "away_team": "Israel",
+                        "home_score": 1,
+                        "away_score": 1,
+                        "tournament": "European Nations League B",
+                        "host": "Serbia"
+                    },
+                    {
+                        "date": "2026-11-14",
+                        "home_team": "Kosovo",
+                        "away_team": "Israel",
+                        "home_score": 0,
+                        "away_score": 0,
+                        "tournament": "European Nations League B",
+                        "host": "Kosovo"
+                    },
+                    {
+                        "date": "2026-11-17",
+                        "home_team": "Austria",
+                        "away_team": "Israel",
+                        "home_score": 1,
+                        "away_score": 1,
+                        "tournament": "European Nations League B",
+                        "host": "Hungary"
+                    }
+                ],
+                "details_end": {}
+            },
+            {
+                "country": "Botswana",
+                "current": true,
+                "total": 4,
+                "wins": 0,
+                "draws": 4,
+                "losses": 0,
+                "date_started": "2026-09-24",
+                "details_streak": [
+                    {
+                        "date": "2026-09-24",
+                        "home_team": "Libya",
+                        "away_team": "Botswana",
+                        "home_score": 2,
+                        "away_score": 2,
+                        "tournament": "African Nations Cup qualifier",
+                        "host": "Libya"
+                    },
+                    {
+                        "date": "2026-09-28",
+                        "home_team": "Tunisia",
+                        "away_team": "Botswana",
+                        "home_score": 2,
+                        "away_score": 2,
+                        "tournament": "African Nations Cup qualifier",
+                        "host": "Tunisia"
+                    },
+                    {
+                        "date": "2026-11-14",
+                        "home_team": "Uganda",
+                        "away_team": "Botswana",
+                        "home_score": 1,
+                        "away_score": 1,
+                        "tournament": "African Nations Cup qualifier",
+                        "host": "Uganda"
+                    },
+                    {
+                        "date": "2026-11-17",
+                        "home_team": "Botswana",
+                        "away_team": "Uganda",
+                        "home_score": 1,
+                        "away_score": 1,
+                        "tournament": "African Nations Cup qualifier",
+                        "host": "Botswana"
+                    }
+                ],
+                "details_end": {}
+            },
+            {
+                "country": "Uganda",
+                "current": true,
+                "total": 3,
+                "wins": 0,
+                "draws": 3,
+                "losses": 0,
+                "date_started": "2026-10-05",
+                "details_streak": [
+                    {
+                        "date": "2026-10-05",
+                        "home_team": "DR Congo",
+                        "away_team": "Uganda",
                         "home_score": 1,
                         "away_score": 1,
                         "tournament": "Friendly",
-                        "host": "India"
+                        "host": "South Africa"
                     },
                     {
-                        "date": "2026-10-01",
-                        "home_team": "New Zealand",
-                        "away_team": "Panama",
+                        "date": "2026-11-14",
+                        "home_team": "Uganda",
+                        "away_team": "Botswana",
                         "home_score": 1,
                         "away_score": 1,
-                        "tournament": "Friendly tournament",
-                        "host": "Japan"
+                        "tournament": "African Nations Cup qualifier",
+                        "host": "Uganda"
                     },
                     {
-                        "date": "2026-10-05",
-                        "home_team": "Ecuador",
-                        "away_team": "Panama",
+                        "date": "2026-11-17",
+                        "home_team": "Botswana",
+                        "away_team": "Uganda",
                         "home_score": 1,
                         "away_score": 1,
-                        "tournament": "Friendly tournament",
-                        "host": "Japan"
-                    },
-                    {
-                        "date": "2026-11-12",
-                        "home_team": "Cura\u00e7ao",
-                        "away_team": "Panama",
-                        "home_score": 0,
-                        "away_score": 0,
-                        "tournament": "CONCACAF Nations League",
-                        "host": "Cura\u00e7ao"
+                        "tournament": "African Nations Cup qualifier",
+                        "host": "Botswana"
                     }
                 ],
                 "details_end": {}
@@ -29842,118 +29953,79 @@
                 "details_end": {}
             },
             {
-                "country": "Israel",
+                "country": "Martinique",
                 "current": true,
                 "total": 3,
                 "wins": 0,
                 "draws": 3,
                 "losses": 0,
-                "date_started": "2026-10-01",
+                "date_started": "2026-10-05",
                 "details_streak": [
                     {
-                        "date": "2026-10-01",
-                        "home_team": "Israel",
-                        "away_team": "Kosovo",
-                        "home_score": 0,
-                        "away_score": 0,
-                        "tournament": "European Nations League B",
-                        "host": "Hungary"
-                    },
-                    {
-                        "date": "2026-10-04",
-                        "home_team": "Ireland",
-                        "away_team": "Israel",
+                        "date": "2026-10-05",
+                        "home_team": "Martinique",
+                        "away_team": "El Salvador",
                         "home_score": 1,
                         "away_score": 1,
-                        "tournament": "European Nations League B",
-                        "host": "Serbia"
+                        "tournament": "CONCACAF Nations League A",
+                        "host": "Martinique"
                     },
                     {
-                        "date": "2026-11-14",
-                        "home_team": "Kosovo",
-                        "away_team": "Israel",
+                        "date": "2026-11-12",
+                        "home_team": "Aruba",
+                        "away_team": "Martinique",
                         "home_score": 0,
                         "away_score": 0,
-                        "tournament": "European Nations League B",
-                        "host": "Kosovo"
+                        "tournament": "CONCACAF Champ qual",
+                        "host": "Aruba"
+                    },
+                    {
+                        "date": "2026-11-16",
+                        "home_team": "Martinique",
+                        "away_team": "Aruba",
+                        "home_score": 1,
+                        "away_score": 1,
+                        "tournament": "CONCACAF Champ qual",
+                        "host": "Martinique"
                     }
                 ],
                 "details_end": {}
             },
             {
-                "country": "Botswana",
+                "country": "Burundi",
                 "current": true,
                 "total": 3,
                 "wins": 0,
                 "draws": 3,
                 "losses": 0,
-                "date_started": "2026-09-24",
+                "date_started": "2026-09-29",
                 "details_streak": [
                     {
-                        "date": "2026-09-24",
-                        "home_team": "Libya",
-                        "away_team": "Botswana",
+                        "date": "2026-09-29",
+                        "home_team": "Burundi",
+                        "away_team": "Algeria",
                         "home_score": 2,
                         "away_score": 2,
                         "tournament": "African Nations Cup qualifier",
-                        "host": "Libya"
+                        "host": "Burundi"
                     },
                     {
-                        "date": "2026-09-28",
-                        "home_team": "Tunisia",
-                        "away_team": "Botswana",
-                        "home_score": 2,
-                        "away_score": 2,
-                        "tournament": "African Nations Cup qualifier",
-                        "host": "Tunisia"
-                    },
-                    {
-                        "date": "2026-11-14",
-                        "home_team": "Uganda",
-                        "away_team": "Botswana",
+                        "date": "2026-11-13",
+                        "home_team": "Zambia",
+                        "away_team": "Burundi",
                         "home_score": 1,
                         "away_score": 1,
                         "tournament": "African Nations Cup qualifier",
-                        "host": "Uganda"
-                    }
-                ],
-                "details_end": {}
-            },
-            {
-                "country": "Kosovo",
-                "current": true,
-                "total": 3,
-                "wins": 0,
-                "draws": 3,
-                "losses": 0,
-                "date_started": "2026-10-01",
-                "details_streak": [
-                    {
-                        "date": "2026-10-01",
-                        "home_team": "Israel",
-                        "away_team": "Kosovo",
-                        "home_score": 0,
-                        "away_score": 0,
-                        "tournament": "European Nations League B",
-                        "host": "Hungary"
+                        "host": "Zambia"
                     },
                     {
-                        "date": "2026-10-04",
-                        "home_team": "Kosovo",
-                        "away_team": "Austria",
+                        "date": "2026-11-17",
+                        "home_team": "Burundi",
+                        "away_team": "Zambia",
                         "home_score": 1,
                         "away_score": 1,
-                        "tournament": "European Nations League B",
-                        "host": "Kosovo"
-                    },
-                    {
-                        "date": "2026-11-14",
-                        "home_team": "Kosovo",
-                        "away_team": "Israel",
-                        "home_score": 0,
-                        "away_score": 0,
-                        "tournament": "European Nations League B",
-                        "host": "Kosovo"
+                        "tournament": "African Nations Cup qualifier",
+                        "host": "Burundi"
                     }
                 ],
                 "details_end": {}
