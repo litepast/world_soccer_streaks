@@ -1,5 +1,5 @@
 {
-    "date_updated": "2026-12-06T23:41:18.836824-06:00",
+    "date_updated": "2026-12-13T23:41:18.871778-06:00",
     "all_time": {
         "Unbeaten": [
             {
@@ -27807,8 +27807,8 @@
             {
                 "country": "United States",
                 "current": true,
-                "total": 6,
-                "wins": 6,
+                "total": 7,
+                "wins": 7,
                 "draws": 0,
                 "losses": 0,
                 "date_started": "2026-09-26",
@@ -27865,6 +27865,15 @@
                         "home_score": 2,
                         "away_score": 0,
                         "tournament": "CONCACAF Nations League",
+                        "host": "United States"
+                    },
+                    {
+                        "date": "2026-12-13",
+                        "home_team": "United States",
+                        "away_team": "Jamaica",
+                        "home_score": 4,
+                        "away_score": 0,
+                        "tournament": "Friendly",
                         "host": "United States"
                     }
                 ],
